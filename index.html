@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Panadería Miga: pan artesanal, bollería y café preparados cada mañana." />
+    <title>Miga — Panadería artesanal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+    <header class="site-header" id="inicio">
+      <div class="container nav-wrap">
+        <a class="brand" href="#inicio" aria-label="Miga, ir al inicio">Mi<span>ga</span></a>
+        <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-principal">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="nav" id="nav-principal" aria-label="Navegación principal">
+          <a href="#productos">Productos</a>
+          <a href="#nosotros">Nuestra historia</a>
+          <a href="#visitanos">Visítanos</a>
+          <a class="nav-cta" href="#pedido">Haz tu pedido</a>
+        </nav>
+        <button class="theme-toggle" type="button" aria-label="Activar modo oscuro" title="Cambiar tema">
+          <span class="sun" aria-hidden="true">☼</span><span class="moon" aria-hidden="true">☾</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="hero section">
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Hecho cada mañana, con calma</p>
+            <h1>El buen pan <em>empieza</em> con tiempo.</h1>
+            <p class="hero-text">Masa madre, ingredientes honestos y el aroma que te hace volver a casa.</p>
+            <div class="hero-actions">
+              <a class="button" href="#productos">Descubre el horno</a>
+              <a class="text-link" href="#visitanos">Cómo llegar <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+          <div class="hero-art reveal" aria-label="Pan artesanal recién horneado" role="img">
+            <div class="sun-shape"></div>
+            <div class="bread bread-one"></div><div class="bread bread-two"></div><div class="bread bread-three"></div>
+            <p>desde<br /><strong>1998</strong></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="benefits" aria-label="Nuestros valores">
+        <div class="container benefits-grid reveal">
+          <p><span>01</span>Masa madre<br />de cultivo propio</p>
+          <p><span>02</span>Harinas de<br />molinos locales</p>
+          <p><span>03</span>Horneado<br />todos los días</p>
+        </div>
+      </section>
+
+      <section class="section products" id="productos">
+        <div class="container">
+          <div class="section-heading reveal"><p class="eyebrow">Recién salidos del horno</p><h2>Favoritos de la casa</h2><a class="text-link" href="#pedido">Ver toda la carta <span aria-hidden="true">→</span></a></div>
+          <div class="product-grid">
+            <article class="product-card reveal"><div class="product-visual sourdough" aria-hidden="true"><i></i><i></i><i></i></div><div><h3>Hogaza de masa madre</h3><p>Fermentación lenta · 750 g</p><strong>S/ 16</strong></div></article>
+            <article class="product-card reveal"><div class="product-visual croissant" aria-hidden="true"><i></i><i></i><i></i></div><div><h3>Croissant de mantequilla</h3><p>Hojaldre francés · unidad</p><strong>S/ 8</strong></div></article>
+            <article class="product-card reveal"><div class="product-visual cinnamon" aria-hidden="true"><i></i></div><div><h3>Rollo de canela</h3><p>Glaseado de vainilla · unidad</p><strong>S/ 10</strong></div></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section story" id="nosotros">
+        <div class="container story-grid">
+          <div class="story-visual reveal" role="img" aria-label="Representación de trigo y pan recién horneado"><span>✳</span><div class="loaf"></div></div>
+          <div class="story-copy reveal"><p class="eyebrow">Nuestra mesa está puesta</p><h2>Un barrio,<br />un horno,<br /><em>muchas historias.</em></h2><p>En Miga creemos que el pan reúne. Por eso amasamos despacio, elegimos bien y abrimos la puerta temprano para que el primer aroma del día sea el del horno.</p><a class="text-link" href="#visitanos">Conoce nuestra historia <span aria-hidden="true">→</span></a></div>
+        </div>
+      </section>
+
+      <section class="visit section" id="visitanos">
+        <div class="container visit-card reveal">
+          <div><p class="eyebrow">Pasa a saludarnos</p><h2>El café está listo.<br />El pan, también.</h2></div>
+          <div class="visit-details"><p><strong>Horario</strong><br />Lun — Sáb · 7:00 — 20:00<br />Dom · 8:00 — 14:00</p><p><strong>Encuéntranos</strong><br />Av. del Pan 128, Barranco<br />Lima, Perú</p></div>
+          <a class="button button-light" href="https://maps.google.com/?q=Barranco,Lima" target="_blank" rel="noopener">Ver en el mapa</a>
+        </div>
+      </section>
+
+      <section class="section order" id="pedido">
+        <div class="container order-inner reveal"><p class="eyebrow">¿Un antojo para mañana?</p><h2>Reserva tu pan antes de que se acabe.</h2><a class="button" href="mailto:hola@panaderiamiga.pe?subject=Quiero%20hacer%20un%20pedido">Escribir a Miga</a></div>
+      </section>
+    </main>
+    <footer class="site-footer"><div class="container"><a class="brand" href="#inicio">Mi<span>ga</span></a><p>Panadería artesanal · Lima, Perú</p><p>© <span id="year"></span> Miga</p></div></footer>
+  </body>
+</html>
